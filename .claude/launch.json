@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "demo",
+      "runtimeExecutable": "yarn",
+      "runtimeArgs": ["workspace", "demo", "dev"],
+      "port": 4768
+    }
+  ]
+}
